@@ -16,7 +16,7 @@ if ($conn->connect_error) {
 }
 
 // เปลี่ยนเป็น ORDER BY id ASC (น้อยไปมาก)
-$result = $conn->query("SELECT * FROM students ORDER BY id ASC");
+$result = $conn->query("SELECT * FROM students ORDER BY student_id ASC");
 ?>
 
 <!DOCTYPE html>
